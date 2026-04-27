@@ -1,0 +1,4 @@
+streamlit
+requests
+xhtml2pdf
+python-docx
